@@ -53,13 +53,6 @@ The Day design uses Anurati by Emmeran Richard and takes inspiration from the Mo
 
 Liquid Glass does not request internet access. Its glass effect uses highlights and transparency. The backdrop in the editor is a preview.
 
-## Verify the download
-
-The package ID is `com.singodiyalabs.liquidglass`. To check the APK on a Windows PC, open PowerShell in the download folder and compare the result with [SHA256SUMS.txt](https://github.com/singodiya/liquid-glass-android/releases/download/v1.2/SHA256SUMS.txt).
-
-```powershell
-Get-FileHash .\Liquid-Glass-1.2.apk -Algorithm SHA256
-```
 
 [Report an issue](https://github.com/singodiya/liquid-glass-android/issues/new) with your Android version, device model, app version and steps to reproduce it. Hide personal details in screenshots.
 
