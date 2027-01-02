@@ -2,9 +2,9 @@
 <h1 align="center">Liquid Glass for Android</h1>
 <p align="center">Build a landscape home screen with music, clocks and controls that match your wallpaper.</p>
 <p align="center">
-  <strong><a href="https://github.com/singodiya/liquid-glass-android/releases/download/v1.1/Liquid-Glass-1.1.apk">Download APK · 7.9 MiB</a></strong> &nbsp; · &nbsp;
-  <a href="https://github.com/singodiya/liquid-glass-android/releases/tag/v1.1">Release notes v1.1</a> &nbsp; · &nbsp;
-  <a href="https://github.com/singodiya/liquid-glass-android/releases/download/v1.1/SHA256SUMS.txt">SHA-256</a>
+  <strong><a href="https://github.com/singodiya/liquid-glass-android/releases/download/v1.2/Liquid-Glass-1.2.apk">Download APK · 7.9 MiB</a></strong> &nbsp; · &nbsp;
+  <a href="https://github.com/singodiya/liquid-glass-android/releases/tag/v1.2">Release notes v1.2</a> &nbsp; · &nbsp;
+  <a href="https://github.com/singodiya/liquid-glass-android/releases/download/v1.2/SHA256SUMS.txt">SHA-256</a>
 </p>
 <p align="center"><strong>Android 12+</strong> &nbsp; · &nbsp; Signed Android package &nbsp; · &nbsp; Singodiya Labs</p>
 
@@ -12,9 +12,22 @@
 
 ## Set up your home screen
 
-1. Open **Liquid-Glass-1.1.apk** on your Android device. If you already use 1.0, choose **Update** to keep your widgets and settings.
-2. Pick one of 60 layouts across 12 categories. Choose a glass finish, tint, opacity and corner radius, then tap **Add to home screen**.
+1. Open **Liquid-Glass-1.2.apk** on your Android device. If you already use 1.0 or 1.1, choose **Update** to keep your widgets and settings.
+2. Choose from 61 layouts across 13 categories. Customize your design, then tap **Add to home screen**.
 3. Hold the widget to resize it in your launcher. To change its design or the app it opens, return to **Liquid Glass → My widgets**.
+
+## New in 1.2 · Mond Day
+
+Display the current weekday in uppercase English with a fully transparent background. Choose **Day → Mond** to start with the gold lettering shown below.
+
+![Day editor with the transparent weekday, custom text color and position controls](images/day.png)
+
+- Choose the full name or three letters. The default color is `#FFD479`. Tap the color code for a custom HEX value.
+- Pinch to resize the text or drag it in the preview. Fine-tune spacing, opacity and position with the sliders. **Center** resets both offsets.
+- Hold the placed widget and stretch it across a row for a wide layout. The thin outline appears only in the editor.
+- The widget follows your local date. Tapping it opens Calendar by default. Use **My widgets** to edit any copy.
+
+The Day design uses Anurati by Emmeran Richard and takes inspiration from the Mond Rainmeter skin by Connect-R.
 
 ## Make it yours
 
@@ -42,10 +55,10 @@ Liquid Glass does not request internet access. Its glass effect uses highlights 
 
 ## Verify the download
 
-The package ID is `com.singodiyalabs.liquidglass`. To check the APK on a Windows PC, open PowerShell in the download folder and compare the result with [SHA256SUMS.txt](https://github.com/singodiya/liquid-glass-android/releases/download/v1.1/SHA256SUMS.txt).
+The package ID is `com.singodiyalabs.liquidglass`. To check the APK on a Windows PC, open PowerShell in the download folder and compare the result with [SHA256SUMS.txt](https://github.com/singodiya/liquid-glass-android/releases/download/v1.2/SHA256SUMS.txt).
 
 ```powershell
-Get-FileHash .\Liquid-Glass-1.1.apk -Algorithm SHA256
+Get-FileHash .\Liquid-Glass-1.2.apk -Algorithm SHA256
 ```
 
 [Report an issue](https://github.com/singodiya/liquid-glass-android/issues/new) with your Android version, device model, app version and steps to reproduce it. Hide personal details in screenshots.
